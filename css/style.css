@@ -1,0 +1,30 @@
+.calcilator{
+    position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -20%);
+   border: 2px solid black;
+   padding: 4px;
+   border-radius: 5px;
+}
+
+.result{
+    width: 98%;
+    height: 120px;
+    font-size: 30px;
+}
+
+.button{
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    gap: 5px;
+    padding-top: 5px;
+}
